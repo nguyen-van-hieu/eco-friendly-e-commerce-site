@@ -1,0 +1,194 @@
+---
+---
+
+<section id="calculator" class="py-20 bg-gradient-to-br from-sage-50 to-emerald-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <!-- Left Content -->
+      <div class="fade-in">
+        <h2 class="text-4xl lg:text-5xl font-bold font-playfair text-forest-900 mb-6">
+          Calculate Your
+          <span class="bg-gradient-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">
+            Carbon Impact
+          </span>
+        </h2>
+        <p class="text-xl text-forest-700 mb-8">
+          Understand the environmental impact of your purchases and discover how much CO₂ you're saving by choosing sustainable alternatives.
+        </p>
+        
+        <!-- Benefits -->
+        <div class="space-y-4 mb-8">
+          <div class="flex items-center space-x-3">
+            <div class="w-6 h-6 bg-emerald-100 rounded-full flex items-center justify-center">
+              <svg class="w-4 h-4 text-emerald-600" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+              </svg>
+            </div>
+            <span class="text-forest-700">Track your environmental footprint</span>
+          </div>
+          <div class="flex items-center space-x-3">
+            <div class="w-6 h-6 bg-emerald-100 rounded-full flex items-center justify-center">
+              <svg class="w-4 h-4 text-emerald-600" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+              </svg>
+            </div>
+            <span class="text-forest-700">Compare sustainable alternatives</span>
+          </div>
+          <div class="flex items-center space-x-3">
+            <div class="w-6 h-6 bg-emerald-100 rounded-full flex items-center justify-center">
+              <svg class="w-4 h-4 text-emerald-600" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path>
+              </svg>
+            </div>
+            <span class="text-forest-700">Get personalized recommendations</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Calculator Form -->
+      <div class="bg-white rounded-3xl shadow-2xl p-8 fade-in delay-300">
+        <div class="mb-8">
+          <h3 class="text-2xl font-bold text-forest-900 mb-2">Carbon Footprint Calculator</h3>
+          <p class="text-forest-600">Enter your details to calculate your impact</p>
+        </div>
+
+        <form class="space-y-6" id="carbon-calculator-form">
+          <!-- Transportation -->
+          <div>
+            <label class="block text-sm font-medium text-forest-900 mb-2">
+              Monthly Transportation (miles)
+            </label>
+            <select 
+              data-name="transportation-select" 
+              data-description="Select monthly transportation distance"
+              class="w-full px-4 py-3 border border-sage-300 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition-colors duration-200"
+            >
+              <option value="0">0-100 miles</option>
+              <option value="300">100-500 miles</option>
+              <option value="800">500-1000 miles</option>
+              <option value="1500">1000+ miles</option>
+            </select>
+          </div>
+
+          <!-- Energy Usage -->
+          <div>
+            <label class="block text-sm font-medium text-forest-900 mb-2">
+              Monthly Energy Usage
+            </label>
+            <select 
+              data-name="energy-usage-select" 
+              data-description="Select monthly energy consumption level"
+              class="w-full px-4 py-3 border border-sage-300 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition-colors duration-200"
+            >
+              <option value="200">Low (under 500 kWh)</option>
+              <option value="500">Medium (500-1000 kWh)</option>
+              <option value="800">High (1000-1500 kWh)</option>
+              <option value="1200">Very High (1500+ kWh)</option>
+            </select>
+          </div>
+
+          <!-- Diet -->
+          <div>
+            <label class="block text-sm font-medium text-forest-900 mb-2">
+              Diet Type
+            </label>
+            <select 
+              data-name="diet-type-select" 
+              data-description="Select your primary diet type"
+              class="w-full px-4 py-3 border border-sage-300 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition-colors duration-200"
+            >
+              <option value="100">Vegan</option>
+              <option value="200">Vegetarian</option>
+              <option value="400">Pescatarian</option>
+              <option value="600">Omnivore</option>
+            </select>
+          </div>
+
+          <!-- Shopping Habits -->
+          <div>
+            <label class="block text-sm font-medium text-forest-900 mb-2">
+              Monthly Shopping Budget
+            </label>
+            <select 
+              data-name="shopping-budget-select" 
+              data-description="Select monthly shopping budget range"
+              class="w-full px-4 py-3 border border-sage-300 rounded-xl focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 transition-colors duration-200"
+            >
+              <option value="50">Under $200</option>
+              <option value="100">$200-$500</option>
+              <option value="200">$500-$1000</option>
+              <option value="300">$1000+</option>
+            </select>
+          </div>
+
+          <!-- Calculate Button -->
+          <button 
+            type="submit"
+            data-name="calculate-carbon-button" 
+            data-description="Calculate carbon footprint based on inputs"
+            class="w-full px-8 py-4 bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-semibold rounded-xl hover:shadow-xl hover:scale-105 transition-all duration-300"
+          >
+            Calculate My Impact
+          </button>
+        </form>
+
+        <!-- Results -->
+        <div id="calculator-results" class="mt-8 p-6 bg-sage-50 rounded-2xl hidden">
+          <div class="text-center">
+            <div class="text-4xl font-bold text-emerald-600 font-playfair mb-2" id="carbon-amount">
+              0 kg
+            </div>
+            <div class="text-forest-700 mb-4">Monthly CO₂ Footprint</div>
+            
+            <div class="grid grid-cols-2 gap-4 mt-6">
+              <div class="text-center">
+                <div class="text-2xl font-bold text-teal-600" id="trees-equivalent">0</div>
+                <div class="text-sm text-forest-600">Trees needed to offset</div>
+              </div>
+              <div class="text-center">
+                <div class="text-2xl font-bold text-emerald-600" id="savings-potential">0 kg</div>
+                <div class="text-sm text-forest-600">Potential savings</div>
+              </div>
+            </div>
+
+            <div class="mt-6 p-4 bg-emerald-100 rounded-xl">
+              <p class="text-emerald-800 font-medium">
+                🌱 By switching to sustainable products, you could reduce your footprint by up to 30%!
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('carbon-calculator-form');
+    const results = document.getElementById('calculator-results');
+    const carbonAmount = document.getElementById('carbon-amount');
+    const treesEquivalent = document.getElementById('trees-equivalent');
+    const savingsPotential = document.getElementById('savings-potential');
+
+    form?.addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const transportation = parseInt(document.querySelector('[data-name="transportation-select"]')?.value || '0');
+      const energy = parseInt(document.querySelector('[data-name="energy-usage-select"]')?.value || '0');
+      const diet = parseInt(document.querySelector('[data-name="diet-type-select"]')?.value || '0');
+      const shopping = parseInt(document.querySelector('[data-name="shopping-budget-select"]')?.value || '0');
+      
+      const totalCarbon = transportation + energy + diet + shopping;
+      const trees = Math.ceil(totalCarbon / 22); // Approximate trees needed to offset 1 ton CO2
+      const savings = Math.floor(totalCarbon * 0.3); // 30% potential savings
+      
+      carbonAmount.textContent = `${totalCarbon} kg`;
+      treesEquivalent.textContent = trees.toString();
+      savingsPotential.textContent = `${savings} kg`;
+      
+      results?.classList.remove('hidden');
+      results?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  });
+</script>

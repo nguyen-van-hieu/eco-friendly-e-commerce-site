@@ -1,0 +1,111 @@
+---
+---
+
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-sage-50 via-emerald-50 to-teal-50">
+  <!-- Background Elements -->
+  <div class="absolute inset-0">
+    <div class="absolute top-20 left-10 w-72 h-72 bg-emerald-200/30 rounded-full blur-3xl animate-pulse"></div>
+    <div class="absolute bottom-20 right-10 w-96 h-96 bg-teal-200/20 rounded-full blur-3xl animate-pulse delay-1000"></div>
+    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gradient-radial from-emerald-100/20 to-transparent rounded-full"></div>
+  </div>
+
+  <!-- Hero Content -->
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <!-- Left Content -->
+      <div class="text-center lg:text-left fade-in">
+        <div class="inline-flex items-center px-4 py-2 bg-emerald-100 rounded-full text-emerald-800 text-sm font-medium mb-6">
+          <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+          </svg>
+          Carbon Neutral Shipping
+        </div>
+        
+        <h1 class="text-5xl lg:text-7xl font-bold font-playfair text-forest-900 mb-6 leading-tight">
+          Shop with
+          <span class="bg-gradient-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">
+            Purpose
+          </span>
+        </h1>
+        
+        <p class="text-xl lg:text-2xl text-forest-700 mb-8 leading-relaxed max-w-2xl">
+          Discover sustainable products that don't compromise on quality. Track your carbon impact and make a difference with every purchase.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+          <button 
+            data-name="shop-now-button" 
+            data-description="Navigate to product catalog"
+            class="px-8 py-4 bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-semibold rounded-2xl hover:shadow-xl hover:scale-105 transition-all duration-300 text-lg"
+          >
+            Shop Now
+          </button>
+          <button 
+            data-name="calculate-impact-button" 
+            data-description="Open carbon footprint calculator"
+            class="px-8 py-4 border-2 border-emerald-600 text-emerald-600 font-semibold rounded-2xl hover:bg-emerald-600 hover:text-white transition-all duration-300 text-lg"
+          >
+            Calculate Impact
+          </button>
+        </div>
+        
+        <!-- Stats -->
+        <div class="grid grid-cols-3 gap-8 mt-12 pt-8 border-t border-sage-200">
+          <div class="text-center">
+            <div class="text-3xl font-bold text-emerald-600 font-playfair">50K+</div>
+            <div class="text-forest-600 text-sm">Trees Planted</div>
+          </div>
+          <div class="text-center">
+            <div class="text-3xl font-bold text-emerald-600 font-playfair">2.5M</div>
+            <div class="text-forest-600 text-sm">CO₂ Offset (kg)</div>
+          </div>
+          <div class="text-center">
+            <div class="text-3xl font-bold text-emerald-600 font-playfair">15K+</div>
+            <div class="text-forest-600 text-sm">Happy Customers</div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Right Content - Hero Image -->
+      <div class="relative fade-in delay-300">
+        <div class="relative">
+          <img 
+            src="https://images.pexels.com/photos/3735747/pexels-photo-3735747.jpeg?auto=compress&cs=tinysrgb&w=800" 
+            alt="Sustainable lifestyle products" 
+            class="w-full h-[600px] object-cover rounded-3xl shadow-2xl"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-emerald-900/20 to-transparent rounded-3xl"></div>
+          
+          <!-- Floating Cards -->
+          <div class="absolute -top-6 -left-6 bg-white p-4 rounded-2xl shadow-xl">
+            <div class="flex items-center space-x-3">
+              <div class="w-12 h-12 bg-emerald-100 rounded-full flex items-center justify-center">
+                <svg class="w-6 h-6 text-emerald-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="font-semibold text-forest-900">Eco-Certified</div>
+                <div class="text-sm text-forest-600">100% Sustainable</div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="absolute -bottom-6 -right-6 bg-white p-4 rounded-2xl shadow-xl">
+            <div class="flex items-center space-x-3">
+              <div class="w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center">
+                <svg class="w-6 h-6 text-teal-600" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="font-semibold text-forest-900">-2.3kg CO₂</div>
+                <div class="text-sm text-forest-600">Per Order</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

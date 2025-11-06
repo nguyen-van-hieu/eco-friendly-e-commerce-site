@@ -1,0 +1,50 @@
+---
+---
+
+<header class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-sage-200">
+  <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      <!-- Logo -->
+      <div class="flex items-center space-x-2">
+        <div class="w-8 h-8 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-full flex items-center justify-center">
+          <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zM6.293 6.707a1 1 0 010-1.414l3-3a1 1 0 011.414 0l3 3a1 1 0 01-1.414 1.414L11 5.414V13a1 1 0 11-2 0V5.414L7.707 6.707a1 1 0 01-1.414 0z" clip-rule="evenodd"></path>
+          </svg>
+        </div>
+        <span class="text-xl font-bold font-playfair text-forest-900">EcoVibe</span>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden md:flex items-center space-x-8">
+        <a href="#products" class="text-forest-700 hover:text-emerald-600 transition-colors duration-200 font-medium">Products</a>
+        <a href="#calculator" class="text-forest-700 hover:text-emerald-600 transition-colors duration-200 font-medium">Carbon Calculator</a>
+        <a href="#impact" class="text-forest-700 hover:text-emerald-600 transition-colors duration-200 font-medium">Our Impact</a>
+        <a href="#about" class="text-forest-700 hover:text-emerald-600 transition-colors duration-200 font-medium">About</a>
+      </div>
+
+      <!-- Cart & Profile -->
+      <div class="flex items-center space-x-4">
+        <button 
+          data-name="cart-button" 
+          data-description="Open shopping cart"
+          class="relative p-2 text-forest-700 hover:text-emerald-600 transition-colors duration-200"
+        >
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-1.5 6M7 13l-1.5 6m0 0h9m-9 0h9"></path>
+          </svg>
+          <span class="absolute -top-1 -right-1 bg-emerald-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+        </button>
+        
+        <button 
+          data-name="mobile-menu-button" 
+          data-description="Toggle mobile navigation menu"
+          class="md:hidden p-2 text-forest-700 hover:text-emerald-600 transition-colors duration-200"
+        >
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
